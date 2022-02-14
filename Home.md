@@ -13,11 +13,11 @@ Hier documenteer ik al mijn onderzoek en zul je uiteindelijk het resultaat zien 
 
 ## Week 1
 ### Job Stories
-1. * Wanneer ik de app start wil ik kunnen inloggen of aanmelden.
-2. * Voordat ik begin met 'liken' wil ik voorkeuren kunnen instellen.
-3. * Wanneer ik een skateboard ga samenstellen wil ik per onderdeel kunnen selecteren, dus deck, trucks, wielen en lagers apart.
-4. * Wanneer ik een skateboard heb samengesteld wil ik hem kunnen delen.
-5. * Als ik boards heb 'ge-liked' wil ik deze terug kunnen vinden.
+1. Wanneer ik de app start wil ik kunnen inloggen of aanmelden.
+2. Voordat ik begin met 'liken' wil ik voorkeuren kunnen instellen.
+3. Wanneer ik een skateboard ga samenstellen wil ik per onderdeel kunnen selecteren, dus deck, trucks, wielen en lagers apart.
+4. Wanneer ik een skateboard heb samengesteld wil ik hem kunnen delen.
+5. Als ik boards heb 'ge-liked' wil ik deze terug kunnen vinden.
 
 **Ik wil verder met job story 5: boards terug kunnen vinden nadat je ze hebt 'ge-liked'.**
 
