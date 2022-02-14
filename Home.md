@@ -15,16 +15,17 @@ Hier documenteer ik al mijn onderzoek en zul je uiteindelijk het resultaat zien 
 ### Job Stories
 1. Wanneer ik de app start wil ik kunnen inloggen of aanmelden.
 2. Voordat ik begin met 'liken' wil ik voorkeuren kunnen instellen.
-3. Wanneer ik een skateboard ga samenstellen wil ik per onderdeel kunnen selecteren, dus deck, trucks, wielen en lagers apart.
-4. Wanneer ik een skateboard heb samengesteld wil ik hem kunnen delen.
-5. Als ik boards heb 'ge-liked' wil ik deze terug kunnen vinden.
+3. Wanneer ik een skateboard ga samenstellen wil ik per onderdeel kunnen selecteren (dus deck, trucks, wielen en lagers apart).
+4. Wanneer ik een skateboard heb samengesteld wil ik hem kunnen benamen kunnen delen.
+5. Wanneer ik boards heb 'ge-liked' wil ik deze terug kunnen vinden.
 
 **Ik wil verder met job story 5: boards terug kunnen vinden nadat je ze hebt 'ge-liked'.**
 
 ### Requirements
-* De gebruiker moet kunnen inloggen.
-* De gebruiker moet aan kunnen melden.
-* De gebruiker moet zijn voorkeuren kunnen instellen.
+* Must have: de gebruiker moet kunnen inloggen.
+* Must have: de gebruiker moet zich aan kunnen melden.
+* Must have: de gebruiker moet voorkeuren kunnen instellen.
+* Should have: de gebruiker zou zijn/haar profiel moeten kunnen personaliseren. 
 * De gebruiker moet een board kunnen samestellen en hier elk onderdeel apart kunnen aanpassen.
 * De gebruiker moet zijn samenstelling (van het board) kunnen delen.
 * De gebruiker moet de board die hij/zij heeft 'geliked' terug kunnen vinden.
