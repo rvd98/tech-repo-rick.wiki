@@ -1,54 +1,9 @@
-Welkom in mijn tech-repo-rick wiki.
+👋
 
-Hier documenteer ik al mijn onderzoek en zul je uiteindelijk het resultaat zien van blok tech.
+This is an example wiki for blok tech. This is **not a template** but more of a blueprint. It will get you up and running quickly with the minimum requirements for your documentation but don't take it _as is_. Add more topics and pages once you get going.
 
-## Opdracht
-* Individueel: maak een werkend en dynamisch onderdeel van een matching applicatie.
-* Groep: maak een dynamisch en volledig werkende matching applicatie.
+We highly recommend you [clone this wiki](https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally) to your local machine with and write markdown with the comfort of your code editor instead of editing straight in the browser.
 
-## Metadata
-* **Name:** Rick van Dijken
-* **Subject:** Tech
-* **Class:** 207
+You can edit the `_Sidebar.md_` file to create a custom table of contents. You can update your personal information in the `_Footer.md_`.
 
-## Week 1
-### Job Stories
-1. Wanneer ik de app start wil ik kunnen inloggen of aanmelden.
-2. Voordat ik begin met 'liken' wil ik voorkeuren kunnen instellen.
-3. Wanneer ik een skateboard ga samenstellen wil ik per onderdeel kunnen selecteren (dus deck, trucks, wielen en lagers apart).
-4. Wanneer ik een skateboard heb samengesteld wil ik hem kunnen benamen kunnen delen.
-5. Wanneer ik boards heb 'ge-liked' wil ik deze terug kunnen vinden.
-
-**Ik wil verder met job story 5: boards terug kunnen vinden nadat je ze hebt 'ge-liked'.**
-
-### Requirements
-* Must have: de gebruiker moet kunnen inloggen.
-* Must have: de gebruiker moet zich aan kunnen melden.
-* Must have: de gebruiker moet voorkeuren kunnen instellen.
-* Should have: de gebruiker zou zijn/haar profiel moeten kunnen personaliseren. 
-* De gebruiker moet een board kunnen samestellen en hier elk onderdeel apart kunnen aanpassen.
-* De gebruiker moet zijn samenstelling (van het board) kunnen delen.
-* De gebruiker moet de board die hij/zij heeft 'geliked' terug kunnen vinden.
-
-### Doelgroep: Skaters van 12 tot 25 jaar oud.
-#### Gedrag
-* Actief.
-* Sociaal.
-* Sportief.
-* Doorzetten.
-
-#### Wensen
-* Skaten.
-* Socializen met vrienden.
-* Nieuwe skate-wear ontdekken.
-
-#### Challenges
-* Weinig geld.
-* Winkels hebben beperkt aanbod.
-* Vaak alleen maar onaanpasbare complete skateboards te koop online.
-
-### Vergelijkbare applicaties
-#### ...
-
-### Wireframe
-![wireframe_likes](https://user-images.githubusercontent.com/90160841/153782627-54b4cb69-c626-4a2b-a8fd-d6d507ea48d4.jpg)
+> Make sure you also edit the paths to the corrent page in your _Sidebar component
