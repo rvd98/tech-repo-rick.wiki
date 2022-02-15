@@ -14,12 +14,12 @@
 * [Deployment](https://github.com/rvd98/tech-repo-rick/wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/rvd98/tech-repo-rick/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Database structure](https://github.com/rvd98/tech-repo-rick/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/rvd98/tech-repo-rick/wiki/javascript)
+* [Component](https://github.com/rvd98/tech-repo-rick/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/rvd98/tech-repo-rick/wiki/feedback)
+* [Progress](https://github.com/rvd98/tech-repo-rick/wiki/progress)
+* [Resources](https://github.com/rvd98/tech-repo-rick/wiki/resources)
