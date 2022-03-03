@@ -1,9 +1,10 @@
-👋
+# Welkom in de tech-repo-rick wiki. 👋
 
-This is an example wiki for blok tech. This is **not a template** but more of a blueprint. It will get you up and running quickly with the minimum requirements for your documentation but don't take it _as is_. Add more topics and pages once you get going.
+![well, hello...](/images/well-hello-wait-what.gif)
 
-We highly recommend you [clone this wiki](https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages#adding-or-editing-wiki-pages-locally) to your local machine with and write markdown with the comfort of your code editor instead of editing straight in the browser.
+Hier documenteer ik al mijn onderzoek en zul je uiteindelijk mijn eindresultaat zien van blok tech.
 
-You can edit the `_Sidebar.md_` file to create a custom table of contents. You can update your personal information in the `_Footer.md_`.
+## Opdracht
 
-> Make sure you also edit the paths to the corrent page in your _Sidebar component
+- **Individueel:** maak een werkend en dynamisch onderdeel van een matching applicatie.
+- **Groep:** maak een dynamisch en volledig werkende matching applicatie.
