@@ -1,7 +1,5 @@
 # Welkom in de tech-repo-rick wiki. 👋
 
-![well, hello...](images/well-hello-wait-what.gif)
-
 Hier documenteer ik al mijn onderzoek en zul je uiteindelijk mijn eindresultaat zien van blok tech.
 
 ## Opdracht
