@@ -3,7 +3,7 @@
 Ik heb om mijn app te deployen naar 3 server providers gekeken:
 
 - DigitalOcean
-- Nelify
+- Netlify
 - Heroku
 
 Ik heb uiteindelijk gekozen ovor Heroku omdat je voor DigitalOcean github pro nodig hebt en Nelify support node.js niet, dus dat hield ook gauw op. Heroku bleef over. Hier heb je geen Github pro nodig en het support node.js. Ook ging ik een beetje mee met wat de rest deed, zodat we elkaar konden helpen.
